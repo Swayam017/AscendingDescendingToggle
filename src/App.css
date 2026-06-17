@@ -1,0 +1,75 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #f4f6f8;
+  font-family: Arial, sans-serif;
+}
+
+.app-container {
+  max-width: 600px;
+  margin: 50px auto;
+  text-align: center;
+}
+
+.title {
+  margin-bottom: 30px;
+  color: #333;
+}
+
+.btn-container {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  margin-bottom: 30px;
+}
+
+.btn {
+  border: none;
+  padding: 12px 20px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 15px;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.title-btn {
+  background-color: #2563eb;
+  color: white;
+}
+
+.title-btn:hover {
+  background-color: #1d4ed8;
+}
+
+.toggle-btn {
+  color: white;
+}
+
+.toggle-btn.desc {
+  background-color: #dc2626;
+}
+
+.toggle-btn.desc:hover {
+  background-color: #b91c1c;
+}
+
+.toggle-btn.asc {
+  background-color: #16a34a;
+}
+
+.toggle-btn.asc:hover {
+  background-color: #15803d;
+}
+
+.btn:hover {
+  transform: translateY(-2px);
+}
+
+.btn:active {
+  transform: translateY(0);
+}
